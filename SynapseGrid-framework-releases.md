@@ -2,6 +2,7 @@ Welcome to the SynapseGrid wiki!
 ### Synapse Grid 1.3.4
 
 Dependencies (gradle):
+
     'ru.primetalk:synapse-grid-core_2.10:1.3.4'
     'ru.primetalk:synapse-grid-akka_2.10:1.3.4'
     'ru.primetalk:synapse-grid-slf4j_2.10:1.3.4'
@@ -9,12 +10,20 @@ Dependencies (gradle):
     'ru.primetalk:synapse-grid-shapeless_2.10:1.3.4'
     'ru.primetalk:synapse-grid-concurrent_2.10:1.3.4'
     'ru.primetalk:synapse-frames_2.10:1.3.4'
-    'ru.primetalk:synapse-frames_2.10:1.3.4'
     'ru.primetalk:synapse-typed-expressions_2.10:1.3.4'
     'ru.primetalk:russian-lang_2.10:1.3.4'
 
 Dependencies (sbt):
-    "ru.primetalk" % "synapse-grid-core" % "1.2.0"
+
+    "ru.primetalk" % "synapse-grid-core" %% "1.3.4"
+    "ru.primetalk" % "synapse-grid-akka" %% "1.3.4"
+    "ru.primetalk" % "synapse-grid-slf4j" %% "1.3.4"
+    "ru.primetalk" % "synapse-grid-rx" %% "1.3.4"
+    "ru.primetalk" % "synapse-grid-shapeless" %% "1.3.4"
+    "ru.primetalk" % "synapse-grid-concurrent" %% "1.3.4"
+    "ru.primetalk" % "synapse-frames" %% "1.3.4"
+    "ru.primetalk" % "synapse-typed-expressions" %% "1.3.4"
+    "ru.primetalk" % "russian-lang" %% "1.3.4"
 
 
 ### Synapse Grid 1.2.0
